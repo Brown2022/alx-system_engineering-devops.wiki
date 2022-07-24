@@ -1,0 +1,2 @@
+Welcome to the alx-system_engineering-devops wiki!
+https://s3.amazonaws.com/alx-intranet.hbtn.io/uploads/medias/2020/9/d8ecfe9109334898b9540ffd20cf64d1c06f0c09.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARDDGGGOUSBVO6H7D%2F20220724%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20220724T194612Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=b1ce44bf6dbbe76c92f58ca887250b7eeb1fad9c4ce1b2c0b76380aefb1163cf
